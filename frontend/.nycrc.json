@@ -1,0 +1,6 @@
+{
+  "all": true,
+  "include": ["src/**/*.js", "src/**/*.jsx"],
+  "extension": [".js", ".jsx"],
+  "exclude-after-remap": false
+}
