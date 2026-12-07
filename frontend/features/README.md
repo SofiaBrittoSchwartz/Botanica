@@ -46,3 +46,19 @@ every file's top-level code runs on page load. Functions called and statements o
 2. Run `npx bddgen`: it lists any step that has no definition yet
 3. Add the step to `steps/plants.steps.js` (or a new `*.steps.js`)
 4. `npm run test:coverage` and look at what the new feature owns
+
+## From idea to feature file to code: the Today view
+
+`features/today/` holds feature files written straight from the product strategy deck
+(Today view, mark done, every reminder is a lesson, add a plant with a schedule). They are
+tagged `@today @todo` and **have no step definitions or app code yet**.
+
+1. **Idea → feature file.** Each file quotes the deck line it comes from. Review it as a
+   product person: is this the behaviour you want? Change the words, not code.
+2. **Feature file → missing steps.** `npm run bdd:todo` lists every step with no code yet
+   and prints a snippet for each (29 today). Normal runs skip those scenarios, so the rest
+   of the suite stays green.
+3. **Steps → app code.** Paste the snippets into `steps/today.steps.js`, fill them in (or
+   hand the feature file + snippets to an AI), then build the Today page until they pass.
+4. **Code → feature coverage.** `npm run test:coverage` adds a `today-view` column to the
+   matrix. Any new code no Today scenario runs is the first thing to question in review.
