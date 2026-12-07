@@ -32,3 +32,11 @@ lerna-debug.log*
 *.sln
 *.sw?
 backend/.env
+
+# Playwright-BDD + feature coverage output
+frontend/.features-gen/
+frontend/test-results/
+frontend/playwright-report/
+frontend/coverage-raw/
+frontend/coverage/
+frontend/.nyc_output/
